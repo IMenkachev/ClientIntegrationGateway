@@ -1,0 +1,17 @@
+﻿@if (!string.IsNullOrWhiteSpace(DataSource))
+{
+    var cssClass = DataSource switch
+    {
+        "legacy" => "badge bg-success",
+        "cache-fresh" => "badge bg-info text-dark",
+        "cache-stale" => "badge bg-warning text-dark",
+        _ => "badge bg-secondary"
+    };
+
+    <span class="@cssClass">@DataSource</span>
+}
+
+@code {
+    [Parameter]
+    public string? DataSource { get; set; }
+}

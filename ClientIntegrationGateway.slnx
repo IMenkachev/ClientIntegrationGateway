@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="docker-compose.yml" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/ClientIntegrationGateway.Api/ClientIntegrationGateway.Api.csproj" Id="f328f4cd-336a-411f-ba53-e4b142abf4e8" />
+    <Project Path="src/ClientIntegrationGateway.Application/ClientIntegrationGateway.Application.csproj" />
+    <Project Path="src/ClientIntegrationGateway.Domain/ClientIntegrationGateway.Domain.csproj" />
+    <Project Path="src/ClientIntegrationGateway.Frontend/ClientIntegrationGateway.Frontend.csproj" Id="ffcefa84-4b87-48d3-b2c9-404ecfd2f9cf" />
+    <Project Path="src/ClientIntegrationGateway.Infrastructure/ClientIntegrationGateway.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ClientIntegrationGateway.UnitTests/ClientIntegrationGateway.UnitTests.csproj" Id="4e2cdfe4-3803-497a-85d2-95370b3cec30" />
+  </Folder>
+</Solution>

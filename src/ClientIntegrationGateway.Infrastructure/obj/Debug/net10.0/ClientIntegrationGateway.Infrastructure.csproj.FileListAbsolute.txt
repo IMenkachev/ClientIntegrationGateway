@@ -1,0 +1,17 @@
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Infrastructure\bin\Debug\net10.0\ClientIntegrationGateway.Infrastructure.deps.json
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Infrastructure\bin\Debug\net10.0\ClientIntegrationGateway.Infrastructure.dll
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Infrastructure\bin\Debug\net10.0\ClientIntegrationGateway.Infrastructure.pdb
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Infrastructure\bin\Debug\net10.0\ClientIntegrationGateway.Application.dll
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Infrastructure\bin\Debug\net10.0\ClientIntegrationGateway.Domain.dll
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Infrastructure\bin\Debug\net10.0\ClientIntegrationGateway.Application.pdb
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Infrastructure\bin\Debug\net10.0\ClientIntegrationGateway.Domain.pdb
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Infrastructure\obj\Debug\net10.0\ClientIntegrationGateway.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Infrastructure\obj\Debug\net10.0\ClientIntegrationGateway.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Infrastructure\obj\Debug\net10.0\ClientIntegrationGateway.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Infrastructure\obj\Debug\net10.0\ClientIntegrationGateway.Infrastructure.AssemblyInfo.cs
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Infrastructure\obj\Debug\net10.0\ClientIntegrationGateway.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Infrastructure\obj\Debug\net10.0\ClientIn.938A74E1.Up2Date
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Infrastructure\obj\Debug\net10.0\ClientIntegrationGateway.Infrastructure.dll
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Infrastructure\obj\Debug\net10.0\refint\ClientIntegrationGateway.Infrastructure.dll
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Infrastructure\obj\Debug\net10.0\ClientIntegrationGateway.Infrastructure.pdb
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Infrastructure\obj\Debug\net10.0\ref\ClientIntegrationGateway.Infrastructure.dll

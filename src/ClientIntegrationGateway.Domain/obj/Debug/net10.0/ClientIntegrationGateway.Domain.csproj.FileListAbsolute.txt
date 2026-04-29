@@ -1,0 +1,11 @@
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Domain\bin\Debug\net10.0\ClientIntegrationGateway.Domain.deps.json
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Domain\bin\Debug\net10.0\ClientIntegrationGateway.Domain.dll
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Domain\bin\Debug\net10.0\ClientIntegrationGateway.Domain.pdb
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Domain\obj\Debug\net10.0\ClientIntegrationGateway.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Domain\obj\Debug\net10.0\ClientIntegrationGateway.Domain.AssemblyInfoInputs.cache
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Domain\obj\Debug\net10.0\ClientIntegrationGateway.Domain.AssemblyInfo.cs
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Domain\obj\Debug\net10.0\ClientIntegrationGateway.Domain.csproj.CoreCompileInputs.cache
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Domain\obj\Debug\net10.0\ClientIntegrationGateway.Domain.dll
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Domain\obj\Debug\net10.0\refint\ClientIntegrationGateway.Domain.dll
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Domain\obj\Debug\net10.0\ClientIntegrationGateway.Domain.pdb
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Domain\obj\Debug\net10.0\ref\ClientIntegrationGateway.Domain.dll

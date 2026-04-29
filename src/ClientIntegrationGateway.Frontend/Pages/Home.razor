@@ -1,0 +1,53 @@
+﻿@page "/"
+@using ClientIntegrationGateway.Frontend.Models
+@using ClientIntegrationGateway.Frontend.Services
+@inject GatewayApiClient ApiClient
+
+<PageTitle>Client Gateway</PageTitle>
+
+<h1>Client Integration Gateway</h1>
+
+<p class="lead">
+    Clean frontend consuming the modern gateway API, not the legacy customer API directly.
+</p>
+
+<div class="card shadow-sm">
+    <div class="card-body">
+        <h5 class="card-title">Gateway health</h5>
+
+        @if (_isLoading)
+        {
+            <p>Checking gateway health...</p>
+        }
+        else if (_health is not null)
+        {
+            <div class="alert alert-success mb-0">
+                <strong>@_health.Service</strong> is @_health.Status
+            </div>
+        }
+
+        <ErrorPanel Error="_error" />
+    </div>
+</div>
+
+@code {
+    private bool _isLoading = true;
+    private HealthResponse? _health;
+    private ApiError? _error;
+
+    protected override async Task OnInitializedAsync()
+    {
+        var result = await ApiClient.GetHealthAsync();
+
+        if (result.IsSuccess)
+        {
+            _health = result.Value;
+        }
+        else
+        {
+            _error = result.Error;
+        }
+
+        _isLoading = false;
+    }
+}

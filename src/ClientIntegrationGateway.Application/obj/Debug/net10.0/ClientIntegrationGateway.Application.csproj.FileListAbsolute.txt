@@ -1,0 +1,15 @@
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Application\bin\Debug\net10.0\ClientIntegrationGateway.Application.deps.json
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Application\bin\Debug\net10.0\ClientIntegrationGateway.Application.dll
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Application\bin\Debug\net10.0\ClientIntegrationGateway.Application.pdb
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Application\bin\Debug\net10.0\ClientIntegrationGateway.Domain.dll
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Application\bin\Debug\net10.0\ClientIntegrationGateway.Domain.pdb
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Application\obj\Debug\net10.0\ClientIntegrationGateway.Application.csproj.AssemblyReference.cache
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Application\obj\Debug\net10.0\ClientIntegrationGateway.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Application\obj\Debug\net10.0\ClientIntegrationGateway.Application.AssemblyInfoInputs.cache
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Application\obj\Debug\net10.0\ClientIntegrationGateway.Application.AssemblyInfo.cs
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Application\obj\Debug\net10.0\ClientIntegrationGateway.Application.csproj.CoreCompileInputs.cache
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Application\obj\Debug\net10.0\ClientIn.157917F3.Up2Date
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Application\obj\Debug\net10.0\ClientIntegrationGateway.Application.dll
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Application\obj\Debug\net10.0\refint\ClientIntegrationGateway.Application.dll
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Application\obj\Debug\net10.0\ClientIntegrationGateway.Application.pdb
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Application\obj\Debug\net10.0\ref\ClientIntegrationGateway.Application.dll

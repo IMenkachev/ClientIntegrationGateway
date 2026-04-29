@@ -1,0 +1,31 @@
+services:
+  client-integration-gateway-api:
+    build:
+      context: .
+      dockerfile: src/ClientIntegrationGateway.Api/Dockerfile
+    container_name: client-integration-gateway-api
+    ports:
+      - "5090:8080"
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      LegacyCustomerApi__BaseUrl: http://host.docker.internal:8080
+      LegacyCustomerApi__TimeoutSeconds: 2
+      Resilience__RetryCount: 2
+      Resilience__InitialDelayMilliseconds: 200
+      Resilience__MaxDelayMilliseconds: 800
+      Resilience__CircuitBreakerFailures: 5
+      Resilience__CircuitBreakerDurationSeconds: 30
+      Cache__CustomerFreshTtlMinutes: 5
+      Cache__CustomerStaleTtlMinutes: 30
+      Cache__ActiveCustomersFreshTtlMinutes: 2
+      Cache__ActiveCustomersStaleTtlMinutes: 15
+
+  client-integration-gateway-frontend:
+    build:
+      context: .
+      dockerfile: src/ClientIntegrationGateway.Frontend/Dockerfile
+    container_name: client-integration-gateway-frontend
+    depends_on:
+      - client-integration-gateway-api
+    ports:
+      - "5091:80"

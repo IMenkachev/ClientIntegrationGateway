@@ -1,0 +1,30 @@
+﻿@using ClientIntegrationGateway.Frontend.Models
+
+@if (Error is not null)
+{
+    <div class="alert alert-danger" role="alert">
+        <h5 class="alert-heading">@Error.Title</h5>
+        <p class="mb-1">@Error.Detail</p>
+
+        <hr />
+
+        <div class="small">
+            <div><strong>Status:</strong> @Error.Status</div>
+
+            @if (!string.IsNullOrWhiteSpace(Error.ErrorCode))
+            {
+                <div><strong>Error code:</strong> @Error.ErrorCode</div>
+            }
+
+            @if (!string.IsNullOrWhiteSpace(Error.TraceId))
+            {
+                <div><strong>Trace ID:</strong> @Error.TraceId</div>
+            }
+        </div>
+    </div>
+}
+
+@code {
+    [Parameter]
+    public ApiError? Error { get; set; }
+}

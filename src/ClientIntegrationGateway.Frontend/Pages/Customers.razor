@@ -1,0 +1,259 @@
+﻿@page "/customers"
+@using ClientIntegrationGateway.Frontend.Models
+@using ClientIntegrationGateway.Frontend.Services
+@inject GatewayApiClient ApiClient
+
+<PageTitle>Customers</PageTitle>
+
+<h1>Customers</h1>
+
+<p class="lead">
+    Manage customers through the Client Integration Gateway.
+</p>
+
+<div class="row g-4">
+    <div class="col-lg-5">
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">Find customer by ID</h5>
+
+                <div class="mb-3">
+                    <label class="form-label">Customer ID</label>
+                    <input class="form-control" @bind="_searchId" />
+                </div>
+
+                <button class="btn btn-primary" @onclick="FindCustomerAsync" disabled="@_isSearching">
+                    @(_isSearching ? "Searching..." : "Search")
+                </button>
+
+                <ErrorPanel Error="_searchError" />
+
+                @if (_foundCustomer is not null)
+                {
+                    <hr />
+                    <CustomerCard Customer="_foundCustomer" DataSource="_searchDataSource" />
+                }
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-7">
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">Active customers</h5>
+
+                <button class="btn btn-outline-primary mb-3" @onclick="LoadActiveCustomersAsync" disabled="@_isLoadingActive">
+                    @(_isLoadingActive ? "Loading..." : "Load active customers")
+                </button>
+
+                @if (!string.IsNullOrWhiteSpace(_activeDataSource))
+                {
+                    <div class="mb-3">
+                        <span class="me-2">Data source:</span>
+                        <DataSourceBadge DataSource="_activeDataSource" />
+                    </div>
+                }
+
+                <ErrorPanel Error="_activeError" />
+
+                @if (_activeCustomers.Count > 0)
+                {
+                    <div class="table-responsive">
+                        <table class="table table-sm align-middle">
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Name</th>
+                                    <th>Email</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var customer in _activeCustomers)
+                                {
+                                    <tr>
+                                        <td>@customer.Id</td>
+                                        <td>@customer.FirstName @customer.LastName</td>
+                                        <td>@customer.Email</td>
+                                        <td>
+                                            <span class="badge bg-success">@customer.Status</span>
+                                        </td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                }
+                else if (_activeLoaded)
+                {
+                    <p class="text-muted mb-0">No active customers returned.</p>
+                }
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="card shadow-sm mt-4">
+    <div class="card-body">
+        <h5 class="card-title">Create or update customer</h5>
+
+        <div class="row g-3">
+            <div class="col-md-2">
+                <label class="form-label">ID</label>
+                <input class="form-control" @bind="_form.Id" />
+            </div>
+
+            <div class="col-md-3">
+                <label class="form-label">First name</label>
+                <input class="form-control" @bind="_form.FirstName" />
+            </div>
+
+            <div class="col-md-3">
+                <label class="form-label">Last name</label>
+                <input class="form-control" @bind="_form.LastName" />
+            </div>
+
+            <div class="col-md-3">
+                <label class="form-label">Email</label>
+                <input class="form-control" @bind="_form.Email" />
+            </div>
+
+            <div class="col-md-1">
+                <label class="form-label">Status</label>
+                <select class="form-select" @bind="_form.Status">
+                    <option value="@CustomerStatus.Active">Active</option>
+                    <option value="@CustomerStatus.Inactive">Inactive</option>
+                </select>
+            </div>
+        </div>
+
+        <button class="btn btn-success mt-3" @onclick="SaveCustomerAsync" disabled="@_isSaving">
+            @(_isSaving ? "Saving..." : "Save")
+        </button>
+
+        <ErrorPanel Error="_saveError" />
+
+        @if (_savedCustomer is not null)
+        {
+            <div class="alert alert-success mt-3">
+                Customer saved successfully.
+            </div>
+
+            <CustomerCard Customer="_savedCustomer" DataSource="legacy" />
+        }
+    </div>
+</div>
+
+@code {
+    private string _searchId = "1";
+    private bool _isSearching;
+    private CustomerResponse? _foundCustomer;
+    private ApiError? _searchError;
+    private string? _searchDataSource;
+
+    private bool _isLoadingActive;
+    private bool _activeLoaded;
+    private readonly List<CustomerResponse> _activeCustomers = [];
+    private ApiError? _activeError;
+    private string? _activeDataSource;
+
+    private bool _isSaving;
+    private CustomerFormModel _form = new()
+    {
+        Id = "1",
+        FirstName = "John",
+        LastName = "Doe",
+        Email = "john@demo.com",
+        Status = CustomerStatus.Active
+    };
+
+    private CustomerResponse? _savedCustomer;
+    private ApiError? _saveError;
+
+    private async Task FindCustomerAsync()
+    {
+        _isSearching = true;
+        _foundCustomer = null;
+        _searchError = null;
+        _searchDataSource = null;
+
+        var result = await ApiClient.GetCustomerByIdAsync(_searchId);
+
+        if (result.IsSuccess)
+        {
+            _foundCustomer = result.Value;
+            _searchDataSource = result.DataSource;
+        }
+        else
+        {
+            _searchError = result.Error;
+        }
+
+        _isSearching = false;
+    }
+
+    private async Task LoadActiveCustomersAsync()
+    {
+        _isLoadingActive = true;
+        _activeLoaded = false;
+        _activeCustomers.Clear();
+        _activeError = null;
+        _activeDataSource = null;
+
+        var result = await ApiClient.GetActiveCustomersAsync();
+
+        if (result.IsSuccess)
+        {
+            _activeCustomers.AddRange(result.Value ?? []);
+            _activeDataSource = result.DataSource;
+            _activeLoaded = true;
+        }
+        else
+        {
+            _activeError = result.Error;
+        }
+
+        _isLoadingActive = false;
+    }
+
+    private async Task SaveCustomerAsync()
+    {
+        _isSaving = true;
+        _saveError = null;
+        _savedCustomer = null;
+
+        var request = new UpsertCustomerRequest(
+            _form.FirstName,
+            _form.LastName,
+            _form.Email,
+            _form.Status);
+
+        var result = await ApiClient.UpsertCustomerAsync(
+            _form.Id,
+            request);
+
+        if (result.IsSuccess)
+        {
+            _savedCustomer = result.Value;
+        }
+        else
+        {
+            _saveError = result.Error;
+        }
+
+        _isSaving = false;
+    }
+
+    private sealed class CustomerFormModel
+    {
+        public string Id { get; set; } = string.Empty;
+
+        public string FirstName { get; set; } = string.Empty;
+
+        public string LastName { get; set; } = string.Empty;
+
+        public string Email { get; set; } = string.Empty;
+
+        public CustomerStatus Status { get; set; } = CustomerStatus.Active;
+    }
+}

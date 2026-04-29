@@ -1,0 +1,1 @@
+C:\Users\IMenk\source\repos\ClientIntegrationGateway\src\ClientIntegrationGateway.Frontend\wwwroot\sample-data\weather.json

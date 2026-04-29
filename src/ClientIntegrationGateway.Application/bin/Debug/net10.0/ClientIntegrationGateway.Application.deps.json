@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "ClientIntegrationGateway.Application/1.0.0": {
+        "dependencies": {
+          "ClientIntegrationGateway.Domain": "1.0.0"
+        },
+        "runtime": {
+          "ClientIntegrationGateway.Application.dll": {}
+        }
+      },
+      "ClientIntegrationGateway.Domain/1.0.0": {
+        "runtime": {
+          "ClientIntegrationGateway.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ClientIntegrationGateway.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ClientIntegrationGateway.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
